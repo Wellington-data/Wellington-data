@@ -1,16 +1,38 @@
-## Hi there 👋
+# Wellington Santos 👋
 
-<!--
-**Wellington-data/Wellington-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Estudante de Ciências de Dados | Estágio / Analista de Dados Júnior  
+📍 Brasil | Remoto  
+📊 SQL • Power BI • PostgreSQL • Excel • Python (básico)
 
-Here are some ideas to get you started:
+Sou estudante de **Ciências de Dados**, com foco em **análise, tratamento e visualização de dados**, aplicando SQL e ferramentas de Business Intelligence para apoiar a tomada de decisão orientada por dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente estou em formação acadêmica e técnica, desenvolvendo projetos práticos em bancos de dados, análise de dados e dashboards.
+
+---
+
+## 🎓 Formação
+- **Graduação em Ciências de Dados** — Descomplica (em andamento)  
+- **Curso Técnico em Análise de Dados** — Digital College (em andamento)
+
+---
+
+## 🛠️ Tecnologias e Ferramentas
+- **Banco de Dados:** PostgreSQL, SQL Server, Neo4j  
+- **Análise de Dados:** SQL, Excel  
+- **Business Intelligence:** Power BI  
+- **Outros:** Git, GitHub, Python (básico)
+
+---
+
+## 📌 Projetos em Destaque
+- 🎟️ **Banco de Dados da Rifa (PostgreSQL)**  
+- 🏢 **Banco de Dados Empresarial (PostgreSQL)**  
+- 📊 **Dashboard Analítico em Power BI**
+
+👉 Consulte os repositórios abaixo para ver modelagem de dados, consultas SQL e dashboards.
+
+---
+
+## 📫 Contato
+- LinkedIn: https://www.linkedin.com/in/wellington-santos-data  
+- Email: wellingtoncrs.data@outlook.com
